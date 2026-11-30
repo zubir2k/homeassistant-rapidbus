@@ -8,7 +8,7 @@ rules:
   config-flow-test-coverage: done
   dependency-transparency:
     status: done
-    comment: No external dependencies required.
+    comment: Uses python-rapidbus package published on PyPI.
   docs-actions: done
   docs-conditions:
     status: exempt
