@@ -1,0 +1,106 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Penjejak Bas Rapid",
+        "description": "Pilih rangkaian bas.",
+        "data": {
+          "category": "Rangkaian"
+        }
+      },
+      "route": {
+        "title": "Pilih laluan",
+        "description": "Pilih nombor laluan bas untuk dipantau.",
+        "data": {
+          "route": "Laluan"
+        }
+      },
+      "stop": {
+        "title": "Hentian anda (pilihan)",
+        "description": "Laluan {route}. Pilih hentian untuk mendapatkan anggaran masa ketibaan dan jarak bas seterusnya. Hentian disenaraikan mengikut arah.",
+        "data": {
+          "stop": "Hentian"
+        }
+      },
+      "reconfigure": {
+        "title": "Konfigurasi semula hentian",
+        "description": "Laluan {route}. Pilih hentian untuk mendapatkan anggaran masa ketibaan dan jarak bas seterusnya, atau pilih Tiada hentian untuk penjejakan laluan sahaja.",
+        "data": {
+          "stop": "Hentian"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Tidak dapat memuat turun data laluan daripada data.gov.my.",
+      "unknown": "Ralat tidak dijangka berlaku."
+    },
+    "abort": {
+      "already_configured": "Laluan dan hentian ini telah pun dikonfigurasi.",
+      "cannot_connect": "Tidak dapat memuat turun data laluan daripada data.gov.my.",
+      "reconfigure_successful": "Konfigurasi semula berjaya.",
+      "unknown": "Ralat tidak dijangka berlaku."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Pilihan",
+        "data": {
+          "scan_interval": "Selang kemas kini",
+          "stale_minutes": "Alih keluar bas daripada peta selepas hilang selama",
+          "timetable_fallback": "Gunakan jadual waktu apabila tiada bas dengan GPS menuju ke hentian anda"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "active_buses": {
+        "name": "Bas aktif"
+      },
+      "next_bus_eta": {
+        "name": "ETA bas seterusnya"
+      },
+      "next_bus_distance": {
+        "name": "Jarak bas seterusnya"
+      },
+      "feed_time": {
+        "name": "Suapan dikemas kini"
+      },
+      "next_bus_status": {
+        "name": "Status bas seterusnya",
+        "state": {
+          "approaching": "Menghampiri",
+          "at_stop": "Di hentian",
+          "scheduled": "Dijadualkan (jadual waktu)",
+          "none_heading_here": "Tiada menuju ke sini",
+          "no_buses": "Tiada bas pada GPS",
+          "no_service": "Tiada perkhidmatan"
+        }
+      },
+      "next_scheduled": {
+        "name": "Bas berjadual seterusnya"
+      }
+    }
+  },
+  "services": {
+    "refresh_static": {
+      "name": "Segar semula data laluan",
+      "description": "Muat turun semula data statik GTFS (laluan, hentian, bentuk) dan muat semula semua laluan."
+    }
+  },
+  "exceptions": {
+    "static_download_failed": {
+      "message": "Tidak dapat memuat turun data statik GTFS: {error}"
+    },
+    "route_not_found": {
+      "message": "Laluan {route} tiada lagi dalam data statik GTFS"
+    },
+    "realtime_feed_error": {
+      "message": "Ralat suapan masa nyata: {error}"
+    },
+    "refresh_static_failed": {
+      "message": "Gagal menyegar semula data statik GTFS: {error}"
+    }
+  }
+}
