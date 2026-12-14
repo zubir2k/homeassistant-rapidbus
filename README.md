@@ -1,4 +1,4 @@
-![Bus Tracker](custom_components/prasarana_bus/brand/logo@2x.png)
+![Bus Tracker](custom_components/prasarana_bus/brand/logo.png)
 ## Rapid Bus Tracker for Home Assistant
 ![GitHub Repo stars](https://img.shields.io/github/stars/zubir2k/homeassistant-rapidbus?style=social)
 [![hacs_badge](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://github.com/hacs/default)
