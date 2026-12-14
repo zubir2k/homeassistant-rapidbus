@@ -46,7 +46,6 @@
       "init": {
         "title": "Pilihan",
         "data": {
-          "scan_interval": "Selang kemas kini",
           "stale_minutes": "Alih keluar bas daripada peta selepas hilang selama",
           "timetable_fallback": "Gunakan jadual waktu apabila tiada bas dengan GPS menuju ke hentian anda"
         }

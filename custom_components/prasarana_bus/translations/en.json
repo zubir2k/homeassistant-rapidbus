@@ -46,7 +46,6 @@
       "init": {
         "title": "Options",
         "data": {
-          "scan_interval": "Update interval",
           "stale_minutes": "Remove a bus from the map after it has been missing for",
           "timetable_fallback": "Use the timetable when no bus with GPS is heading to your stop"
         }

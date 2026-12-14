@@ -16,7 +16,7 @@ from homeassistant.core import HomeAssistant
 from homeassistant.helpers.update_coordinator import DataUpdateCoordinator, UpdateFailed
 
 from .const import (
-    CONF_CATEGORY, CONF_ROUTE, CONF_SCAN_INTERVAL, CONF_STOP, CONF_TIMETABLE_FALLBACK,
+    CONF_CATEGORY, CONF_ROUTE, CONF_STOP, CONF_TIMETABLE_FALLBACK,
     DEFAULT_SCAN_INTERVAL, DOMAIN, FEED_TZ, NO_STOP, SCHEDULE_HORIZON_H,
 )
 from .data import get_data
@@ -56,7 +56,7 @@ class RouteCoordinator(DataUpdateCoordinator[RouteData]):
         super().__init__(
             hass, _LOGGER, config_entry=entry,
             name=f"{DOMAIN}_{entry.data[CONF_ROUTE]}",
-            update_interval=timedelta(seconds=opts.get(CONF_SCAN_INTERVAL, DEFAULT_SCAN_INTERVAL)),
+            update_interval=timedelta(seconds=DEFAULT_SCAN_INTERVAL),
         )
         self.category: str = entry.data[CONF_CATEGORY]
         self.static = static
