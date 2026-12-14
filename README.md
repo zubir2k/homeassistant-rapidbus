@@ -183,6 +183,12 @@ To be told when a bus is at your stop, trigger on `sensor.…_next_bus_status` c
 - `speed_kmh` assumes the feed reports km/h; this hasn't been verified yet.
 - Map tiles load straight from OpenStreetMap in your browser. No key needed.
 
+## 🗑️ Removal
+
+1. Go to **Settings > Devices & services**, select **Rapid Bus Tracker**, open the three-dot menu on the entry, and click **Delete**.
+2. Open **HACS** (or **Settings > Marketplace** on HA 2026.11+), find **Rapid Bus Tracker**, and select **Remove**.
+3. Restart Home Assistant.
+
 ## Credits
 
 - Bus data © Prasarana Malaysia Berhad via [data.gov.my](https://data.gov.my), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). ETAs, statuses and timetable estimates are derived from that data by this integration and are not published by Prasarana.
