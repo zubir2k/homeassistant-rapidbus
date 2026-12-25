@@ -1,10 +1,10 @@
 ![Bus Tracker](custom_components/prasarana_bus/brand/logo.png)
 ## Rapid Bus Tracker for Home Assistant
-![GitHub Repo stars](https://img.shields.io/github/stars/zubir2k/homeassistant-rapidbus?style=social)
-[![hacs_badge](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://github.com/hacs/default)
-[![hacs_badge](https://img.shields.io/badge/HACS-Integration-41BDF5.svg)](https://github.com/hacs/integration)
-![GitHub all releases](https://img.shields.io/badge/dynamic/json?color=41BDF5&logo=home-assistant&label=Download%20Count&suffix=%20installs&cacheSeconds=15600&url=https://analytics.home-assistant.io/custom_integrations.json&query=$.prasarana_bus.total)
-[![Buy](https://img.shields.io/badge/Belanja-Coffee-yellow.svg)](https://zubirco.de/buymecoffee)
+[![GitHub Repo stars](https://raw.githubusercontent.com/zubir2k/homeassistant-rapidbus/badges/stars.svg)](https://github.com/zubir2k/homeassistant-rapidbus/stargazers)
+[![hacs_badge](https://raw.githubusercontent.com/zubir2k/homeassistant-rapidbus/badges/hacs-default.svg)](https://github.com/hacs/default)
+[![hacs_badge](https://raw.githubusercontent.com/zubir2k/homeassistant-rapidbus/badges/hacs-integration.svg)](https://github.com/hacs/integration)
+[![Download Count](https://raw.githubusercontent.com/zubir2k/homeassistant-rapidbus/badges/installs.svg)](https://analytics.home-assistant.io/)
+[![Buy](https://raw.githubusercontent.com/zubir2k/homeassistant-rapidbus/badges/belanja-coffee.svg)](https://zubirco.de/buymecoffee)
 [![Github Releases](https://img.shields.io/github/v/release/zubir2k/homeassistant-rapidbus)](https://github.com/zubir2k/homeassistant-rapidbus/releases)
 
 Live RapidKL and MRT feeder buses in Home Assistant: every bus on the map, an ETA to your stop, \
