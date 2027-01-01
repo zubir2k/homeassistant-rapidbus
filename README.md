@@ -194,10 +194,19 @@ To be told when a bus is at your stop, trigger on `sensor.…_next_bus_status` c
 - Bus data © Prasarana Malaysia Berhad via [data.gov.my](https://data.gov.my), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). ETAs, statuses and timetable estimates are derived from that data by this integration and are not published by Prasarana.
 - Maps by [Leaflet](https://leafletjs.com) (BSD-2, bundled) and © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors.
 - Bus icons are original artwork, generated with `tools/bus3d.py`.
-- Join our Community [Home Assistant Malaysia](https://www.facebook.com/groups/homeassistantmalaysia)
 
 ## Disclaimer
 
 This is an independent, unofficial community project. It is not affiliated with, endorsed by or connected to Prasarana Malaysia Berhad, RapidKL or any Rapid operator. All product names, logos and brands belong to their respective owners; RapidKL and route names are used only to describe which buses the integration works with.
 
 ETAs are estimates and can be wrong or missing, because not every bus reports its position. Don't rely on them for time-critical travel; check official channels for service updates.
+
+## 📢 Join us
+
+<a href="https://home-assistant.my">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://home-assistant.my/badge/ha-malaysia-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://home-assistant.my/badge/ha-malaysia.png">
+    <img alt="Home Assistant Malaysia" src="https://home-assistant.my/badge/ha-malaysia.png" width="240">
+  </picture>
+</a>
